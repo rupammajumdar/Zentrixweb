@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+}
+
+/* login box */
+
+.login-container{
+width:350px;
+padding:40px;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+text-align:center;
+box-shadow:0 0 25px rgba(0,255,255,0.4);
+}
+
+/* title */
+
+.login-container h2{
+color:#00ffff;
+margin-bottom:10px;
+text-shadow:0 0 10px #00ffff;
+}
+
+.login-container p{
+margin-bottom:25px;
+color:#cfd8ff;
+}
+
+/* inputs */
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+outline:none;
+background:rgba(255,255,255,0.1);
+color:white;
+}
+
+/* button */
+
+button{
+width:100%;
+padding:12px;
+margin-top:15px;
+border:none;
+border-radius:25px;
+background:linear-gradient(45deg,#00ffff,#6a5acd);
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:
+0 0 10px #00ffff,
+0 0 20px #00ffff;
+}
+
+/* signup */
+
+.signup{
+margin-top:20px;
+font-size:14px;
+}
+
+.signup a{
+color:#00ffff;
+text-decoration:none;
+}

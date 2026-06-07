@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron', sans-serif;
+}
+
+/* Background */
+
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#050510,#0a0f2c,#000000);
+color:white;
+text-align:center;
+}
+
+/* Main Heading */
+
+h1{
+font-size:60px;
+letter-spacing:4px;
+margin-bottom:15px;
+color:#00f7ff;
+text-shadow:
+0 0 5px #00f7ff,
+0 0 10px #00f7ff,
+0 0 20px #0088ff;
+}
+
+/* Tagline */
+
+p{
+font-size:18px;
+margin-bottom:50px;
+color:#b8eaff;
+letter-spacing:2px;
+opacity:0.9;
+}
+
+/* Button */
+
+button{
+padding:15px 40px;
+font-size:16px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+
+color:white;
+background:linear-gradient(90deg,#00f7ff,#0066ff);
+
+box-shadow:
+0 0 10px #00f7ff,
+0 0 20px #0066ff;
+
+transition:0.4s;
+}
+
+/* Button Hover Effect */
+
+button:hover{
+transform:scale(1.08);
+box-shadow:
+0 0 20px #00f7ff,
+0 0 40px #0066ff,
+0 0 60px #00f7ff;
+}
+
+/* Link Style */
+a{
+display:block;
+margin:20px 0;
+text-decoration:none;
+}
